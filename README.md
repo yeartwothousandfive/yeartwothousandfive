@@ -63,7 +63,7 @@ $ cat kier.json
 
 <div align="center">
 <a href="https://data-card-for-spotify.herokuapp.com/card?user_id=rngj9zygboy93nv03i0jlrwym">
-  <img src="https://data-card-for-spotify.herokuapp.com/api/card?user_id=rngj9zygboy93nv03i0jlrwym" alt="Spotify Stats" />
+  <img src="https://data-card-for-spotify.herokuapp.com/api/card?user_id=rngj9zygboy93nv03i0jlrwym" alt="Data Card for Spotify">
 </a>
 </div>
 
@@ -72,8 +72,7 @@ $ cat kier.json
 ## `> connect`
 
 <div align="center">
-
-[![Email](https://img.shields.io/badge/yeartwothousandfive@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:yeartwothousandfive@gmail.com)
+[![Email](https:/gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:yeartwothousandfive@gmail.com)
 
 </div>
 
@@ -83,6 +82,6 @@ $ cat kier.json
 
 *"Even the smallest spark can light the way."*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=100&section=footer" />
+<img="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=100&section=footer" />
 
 </div>
