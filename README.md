@@ -25,7 +25,8 @@
 ## Now Playing
 
 <p align="center">
-  <a href="https://open.spotify.com/user/rngj9zygboy93nv03i0jlrwym"><img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=rngj9zygboy93nv03i0jlrwym&count=5&width=600&theme=dark&bg_color=0d1224&accent_color=34d399" width="600" alt="My recently played tracks on Spotify" /></a>
+  <a href="https://data-card-for-spotify.herokuapp.com/card?user_id=rngj9zygboy93nv03i0jlrwym">
+    <img src="https://data-card-for-spotify.herokuapp.com/api/card?user_id=rngj9zygboy93nv03i0jlrwym" width="420" alt="Data Card for Spotify" />
+  </a>
 </p>
-
 <img src="./footer.svg" width="100%" alt="Even the smallest spark can light the way." />
