@@ -1,109 +1,109 @@
-<div align="center">
+&lt;div align=&quot;center&quot;&gt;
 
-<!-- Animated Waving & Twinkling Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=hey,%20i'm%20kier%20%F0%9F%91%8B&fontSize=44&fontColor=ffffff&fontAlignY=45&animation=twinkling" width="100%" alt="hey, i'm kier header" />
+&lt;!-- Animated Waving Header (Slate &amp; Indigo Professional Theme) --&gt;
+&lt;img src=&quot;https://capsule-render.vercel.app/api?type=waving&amp;color=0:0f172a,50:1e293b,100:312e81&amp;height=190&amp;section=header&amp;text=Kier&amp;fontSize=46&amp;fontColor=f8fafc&amp;fontAlignY=42&amp;desc=Tools%20%26%20Environments&amp;descAlignY=63&amp;descSize=16&amp;descColor=94a3b8&amp;animation=fadeIn&quot; width=&quot;100%&quot; alt=&quot;Kier Header&quot; /&gt;
 
-<!-- Animated Typing Tagline (Tools & Environments) -->
-<a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=580&lines=PHP+%E2%80%A2+Python+%E2%80%A2+JavaScript+%E2%80%A2+C%2FC%2B%2B+%E2%80%A2+Java+%E2%80%A2+Shell;MySQL+%E2%80%A2+SQLite+%E2%80%A2+scikit-learn+%E2%80%A2+Docker+%E2%80%A2+Git;Manjaro+Linux+%E2%80%A2+Ubuntu+%E2%80%A2+Termux+%E2%80%A2+VS+Code" alt="Typing SVG" />
-</a>
+&lt;!-- Mobile-Friendly Animated Typing Tagline --&gt;
+&lt;a href=&quot;https://git.io/typing-svg&quot;&gt;
+  &lt;img src=&quot;https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=14&amp;duration=3200&amp;pause=1200&amp;color=818CF8&amp;center=true&amp;vCenter=true&amp;width=460&amp;height=36&amp;lines=PHP+%E2%80%A2+Python+%E2%80%A2+JavaScript+%E2%80%A2+C%2FC%2B%2B+%E2%80%A2+Java;MySQL+%E2%80%A2+SQLite+%E2%80%A2+scikit-learn+%E2%80%A2+Docker;Manjaro+Linux+%E2%80%A2+Ubuntu+%E2%80%A2+Termux+%E2%80%A2+VS+Code&quot; alt=&quot;Typing SVG&quot; /&gt;
+&lt;/a&gt;
 
-<!-- Profile Views & Email Badges -->
-<img src="https://komarev.com/ghpvc/?username=yeartwothousandfive&label=Profile%20Views&color=7c3aed&style=flat-square" alt="Profile Views" />
-<a href="mailto:yeartwothousandfive@gmail.com">
-<img src="https://img.shields.io/badge/yeartwothousandfive@gmail.com-302b63?style=flat-square&logo=gmail&logoColor=a78bfa" alt="Email" />
-</a>
+<br/>
 
-</div>
+&lt;!-- Contact &amp; Profile Badges --&gt;
+&lt;a href=&quot;mailto:yeartwothousandfive@gmail.com&quot;&gt;
+  &lt;img src=&quot;https://img.shields.io/badge/Email-yeartwothousandfive@gmail.com-1e293b?style=flat-square&amp;logo=gmail&amp;logoColor=818cf8&quot; alt=&quot;Email&quot; /&gt;
+&lt;/a&gt;
+&lt;a href=&quot;https://github.com/yeartwothousandfive&quot;&gt;
+  &lt;img src=&quot;https://img.shields.io/badge/GitHub-yeartwothousandfive-1e293b?style=flat-square&amp;logo=github&amp;logoColor=f8fafc&quot; alt=&quot;GitHub&quot; /&gt;
+&lt;/a&gt;
+&lt;img src=&quot;https://komarev.com/ghpvc/?username=yeartwothousandfive&amp;label=Views&amp;color=4f46e5&amp;style=flat-square&quot; alt=&quot;Profile Views&quot; /&gt;
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" height="3" alt="animated divider" />
+&lt;/div&gt;
 
-<!-- Animated Terminal Section Header: setup -->
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=2200&pause=2500&color=A78BFA&vCenter=true&width=320&height=30&lines=%3E+setup;cat+env.json" alt="> setup" />
+<br/>
 
-<img align="right" width="220" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="coding animation" />
+### Environment Overview
 
-```
+```json
 {
-  "languages": ["PHP", "Python", "JavaScript", "HTML5", "CSS3", "C", "C++", "Java", "Shell"],
-  "data_and_ml": ["MySQL", "SQLite", "scikit-learn"],
-  "tools": ["Docker", "Git", "GitHub Pages", "VS Code"],
-  "environments": ["Manjaro Linux", "Ubuntu", "Termux"]
+  "languages": [
+    "PHP", "Python", "JavaScript",
+    "HTML5", "CSS3", "C", "C++", "Java", "Shell"
+  ],
+  "data_and_ml": [
+    "MySQL", "SQLite", "scikit-learn"
+  ],
+  "tooling": [
+    "Docker", "Git", "GitHub Pages", "VS Code"
+  ],
+  "environments": [
+    "Manjaro Linux", "Ubuntu", "Termux"
+  ]
 }
-
 ```
 
-<br clear="right"/>
+<br/>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" height="3" alt="animated divider" />
+### Technical Stack
 
-<!-- Animated Terminal Section Header: skills -->
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=2200&pause=2500&color=A78BFA&vCenter=true&width=320&height=30&lines=%3E+tools;echo+%24PATH" alt="> tools" />
-
-<div align="center">
+&lt;div align=&quot;center&quot;&gt;
 
 **Languages**
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=php,py,js,html,css,c,cpp,java,bash&theme=dark" alt="Languages" />
-</p>
+&lt;p align=&quot;center&quot;&gt;
+  &lt;img src=&quot;https://skillicons.dev/icons?i=php,py,js,html,css,c,cpp,java,bash&amp;perline=5&amp;theme=dark&quot; alt=&quot;Languages&quot; /&gt;
+&lt;/p&gt;
 
-**Tools & Environments**
+**Data, Tooling & Environments**
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=mysql,sqlite,sklearn,docker,git,vscode,linux,ubuntu&theme=dark" alt="Tools and Environments" />
-</p>
+&lt;p align=&quot;center&quot;&gt;
+  &lt;img src=&quot;https://skillicons.dev/icons?i=mysql,sqlite,sklearn,docker,git,vscode,linux,ubuntu&amp;perline=4&amp;theme=dark&quot; alt=&quot;Tools and Environments&quot; /&gt;
+&lt;/p&gt;
 
-<p align="center">
-<img src="https://img.shields.io/badge/Manjaro-35BF5C?style=flat-square&logo=manjaro&logoColor=white" alt="Manjaro" />
-<img src="https://img.shields.io/badge/Termux-000000?style=flat-square&logo=gnometerminal&logoColor=white" alt="Termux" />
-<img src="https://img.shields.io/badge/GitHub%20Pages-222222?style=flat-square&logo=githubpages&logoColor=white" alt="GitHub Pages" />
-</p>
+&lt;p align=&quot;center&quot;&gt;
+  &lt;img src=&quot;https://img.shields.io/badge/Manjaro-1e293b?style=flat-square&amp;logo=manjaro&amp;logoColor=35BF5C&quot; alt=&quot;Manjaro Linux&quot; /&gt;
+  &lt;img src=&quot;https://img.shields.io/badge/Termux-1e293b?style=flat-square&amp;logo=gnometerminal&amp;logoColor=f8fafc&quot; alt=&quot;Termux&quot; /&gt;
+  &lt;img src=&quot;https://img.shields.io/badge/GitHub%20Pages-1e293b?style=flat-square&amp;logo=githubpages&amp;logoColor=f8fafc&quot; alt=&quot;GitHub Pages&quot; /&gt;
+&lt;/p&gt;
 
-</div>
+&lt;/div&gt;
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" height="3" alt="animated divider" />
+<br/>
 
-<!-- Animated Terminal Section Header: stats -->
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=2200&pause=2500&color=A78BFA&vCenter=true&width=320&height=30&lines=%3E+stats;git+log+--stat" alt="> stats" />
+### GitHub Metrics
 
-<div align="center">
+&lt;div align=&quot;center&quot;&gt;
 
-<img src="https://github-readme-stats.vercel.app/api?username=yeartwothousandfive&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=a78bfa&text_color=ffffff&rank_icon=github" height="165" alt="GitHub Stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yeartwothousandfive&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&text_color=ffffff" height="165" alt="Top Languages" />
+&lt;p align=&quot;center&quot;&gt;
+  &lt;img src=&quot;https://github-readme-stats.vercel.app/api?username=yeartwothousandfive&amp;show_icons=true&amp;hide_border=false&amp;bg_color=0d1117&amp;border_color=30363d&amp;title_color=818cf8&amp;icon_color=818cf8&amp;text_color=e2e8f0&amp;rank_icon=github&quot; width=&quot;420&quot; alt=&quot;GitHub Stats&quot; /&gt;
+&lt;/p&gt;
 
-<img src="https://streak-stats.demolab.com?user=yeartwothousandfive&theme=tokyonight&hide_border=true&background=0D1117&ring=A78BFA&fire=A78BFA&currStreakLabel=A78BFA" alt="GitHub Streak" />
+&lt;p align=&quot;center&quot;&gt;
+  &lt;img src=&quot;https://github-readme-stats.vercel.app/api/top-langs/?username=yeartwothousandfive&amp;layout=compact&amp;hide_border=false&amp;bg_color=0d1117&amp;border_color=30363d&amp;title_color=818cf8&amp;text_color=e2e8f0&quot; width=&quot;420&quot; alt=&quot;Top Languages&quot; /&gt;
+&lt;/p&gt;
 
-</div>
+&lt;p align=&quot;center&quot;&gt;
+  &lt;img src=&quot;https://streak-stats.demolab.com?user=yeartwothousandfive&amp;hide_border=false&amp;background=0D1117&amp;border=30363D&amp;ring=818CF8&amp;fire=818CF8&amp;currStreakLabel=818CF8&amp;sideLabels=E2E8F0&amp;currStreakNum=F8FAFC&amp;sideNums=F8FAFC&amp;dates=94A3B8&quot; width=&quot;420&quot; alt=&quot;GitHub Streak&quot; /&gt;
+&lt;/p&gt;
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" height="3" alt="animated divider" />
+&lt;/div&gt;
 
-<!-- Animated Terminal Section Header: now_playing -->
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=2200&pause=2500&color=A78BFA&vCenter=true&width=340&height=30&lines=%3E+now_playing;spotify+--status" alt="> now_playing" />
+<br/>
 
-<div align="center">
-<a href="https://data-card-for-spotify.herokuapp.com/card?user_id=rngj9zygboy93nv03i0jlrwym">
-<img src="https://data-card-for-spotify.herokuapp.com/api/card?user_id=rngj9zygboy93nv03i0jlrwym" alt="Data Card for Spotify" />
-</a>
-</div>
+### Now Playing
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" height="3" alt="animated divider" />
+&lt;div align=&quot;center&quot;&gt;
+  &lt;a href=&quot;https://data-card-for-spotify.herokuapp.com/card?user_id=rngj9zygboy93nv03i0jlrwym&quot;&gt;
+    &lt;img src=&quot;https://data-card-for-spotify.herokuapp.com/api/card?user_id=rngj9zygboy93nv03i0jlrwym&quot; alt=&quot;Data Card for Spotify&quot; /&gt;
+  &lt;/a&gt;
+&lt;/div&gt;
 
-<!-- Animated Terminal Section Header: connect -->
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=2200&pause=2500&color=A78BFA&vCenter=true&width=320&height=30&lines=%3E+connect;ping+kier" alt="> connect" />
+<br/>
 
-<div align="center">
+&lt;div align=&quot;center&quot;&gt;
 
-<a href="mailto:yeartwothousandfive@gmail.com">
-<img src="https://img.shields.io/badge/yeartwothousandfive@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
-</a>
-<a href="https://github.com/yeartwothousandfive">
-<img src="https://img.shields.io/badge/GitHub-yeartwothousandfive-302b63?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
-</a>
+&lt;!-- Animated Waving Footer --&gt;
+&lt;img src=&quot;https://capsule-render.vercel.app/api?type=waving&amp;color=0:0f172a,50:1e293b,100:312e81&amp;height=105&amp;section=footer&amp;text=Even%20the%20smallest%20spark%20can%20light%20the%20way.&amp;fontSize=14&amp;fontColor=94a3b8&amp;fontAlignY=68&amp;animation=fadeIn&quot; width=&quot;100%&quot; alt=&quot;Footer&quot; /&gt;
 
-<sub>or just copy it: <code>yeartwothousandfive@gmail.com</code></sub>
-
-<!-- Animated Waving & Fade-In Footer -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=110&section=footer&text=Even%20the%20smallest%20spark%20can%20light%20the%20way.&fontSize=15&fontColor=a78bfa&fontAlignY=65&animation=fadeIn" width="100%" alt="footer" />
-
-</div>
+&lt;/div&gt;
