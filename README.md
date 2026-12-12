@@ -7,7 +7,7 @@
 
 ## Stack
 
-<img src="./stack.svg" width="100%" alt="Languages: PHP, Python, JavaScript, C, C++, Java, Shell; Web: HTML, CSS, GitHub Pages; Data and ML: MySQL, SQLite, scikit-learn; Tools: Git, Docker, VS Code; Systems: Manjaro, Ubuntu, Termux" />
+<img src="./stack.svg" width="100%" alt="Languages: PHP, Python, JavaScript, C, C++, Java, Kotlin, Shell; Web and Cloud: HTML, CSS, GitHub Pages, Render, Oracle; Data and ML: MySQL, MariaDB, SQLite, MongoDB, TiDB, scikit-learn; Tools: Git, Docker, VS Code, Android Studio, Antigravity, DBeaver; Systems: Manjaro, Ubuntu, Termux" />
 
 ## Activity
 
