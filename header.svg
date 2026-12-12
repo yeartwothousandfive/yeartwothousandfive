@@ -6,9 +6,9 @@
 @media (prefers-reduced-motion:reduce){.t1{opacity:1}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
 <defs><clipPath id="c"><rect width="900" height="260" rx="18"/></clipPath>
 <linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="450" y2="0" spreadMethod="repeat">
-<stop offset="0" stop-color="#22d3ee"/><stop offset=".33" stop-color="#818cf8"/><stop offset=".66" stop-color="#f472b6"/><stop offset="1" stop-color="#22d3ee"/>
+<stop offset="0" stop-color="#22d3ee"/><stop offset=".33" stop-color="#818cf8"/><stop offset=".66" stop-color="#60a5fa"/><stop offset="1" stop-color="#22d3ee"/>
 <animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="450 0" dur="7s" repeatCount="indefinite"/></linearGradient>
 <filter id="b" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="55"/></filter></defs>
-<g clip-path="url(#c)"><rect width="900" height="260" fill="#0d1224"/><g filter="url(#b)" opacity=".45"><circle class="a" cx="160" cy="60" r="110" fill="#4f46e5"/><circle class="b" cx="740" cy="230" r="120" fill="#0891b2"/><circle class="a" cx="640" cy="20" r="80" fill="#db2777"/></g>
+<g clip-path="url(#c)"><rect width="900" height="260" fill="#0d1224"/><g filter="url(#b)" opacity=".45"><circle class="a" cx="160" cy="60" r="110" fill="#4f46e5"/><circle class="b" cx="740" cy="230" r="120" fill="#0891b2"/><circle class="a" cx="640" cy="20" r="80" fill="#2563eb"/></g>
 <g text-anchor="middle"><text x="450" y="128" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="84" font-weight="800" fill="url(#g)">Hi, I'm Kier</text>
 <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="26" fill="#e2e8f0"><text class="t t1" x="450" y="197">Developer</text><text class="t t2" x="450" y="197">Linux enthusiast</text><text class="t t3" x="450" y="197">Machine learning</text></g></g></g></svg>
