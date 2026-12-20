@@ -32,9 +32,9 @@
       <p><code>Kotlin</code> <code>C / C++</code> <code>CMake</code> <code>Android NDK</code> <code>Media3</code></p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/yeartwothousandfive/multilogin-manjaro">Multilogin for Manjaro</a></h3>
-      <p>Unofficial Arch / Manjaro Linux community package and PKGBUILD workflow for running Multilogin Desktop natively via <code>pacman</code>.</p>
-      <p><code>Shell</code> <code>PKGBUILD</code> <code>Manjaro Linux</code> <code>Arch Packaging</code></p>
+      <h3><a href="https://github.com/yeartwothousandfive/noveldl-android">NovelDL</a></h3>
+      <p>Native Android web-novel-to-EPUB 3 downloader with multi-part parallel crawling, sandboxed JS plugins, resilient <code>WorkManager</code> queues, and incremental updates.</p>
+      <p><code>Kotlin</code> <code>Jetpack Compose</code> <code>QuickJS</code> <code>WorkManager</code> <code>EPUB 3</code></p>
     </td>
   </tr>
 </table>
