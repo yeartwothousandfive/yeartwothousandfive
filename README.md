@@ -1,4 +1,4 @@
-<img src="./header.svg" width="100%" alt="Hi, I'm Kier — Full-Stack & Cloud Developer, Native Android & Kotlin Engineer, Linux Enthusiast, Applied ML & Search Builder." />
+<img src="./header.svg" width="100%" alt="Hi, I'm Kier — Full-Stack & Cloud Developer, Native Android & Kotlin Engineer, Linux Enthusiast, Applied Machine Learning." />
 
 <p align="center">
   <a href="mailto:yeartwothousandfive@gmail.com"><img src="https://img.shields.io/badge/Email-0f172a?style=for-the-badge&logo=gmail&logoColor=38bdf8" alt="Email" /></a>
@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  Software developer building <strong>cloud-first web applications</strong>, <strong>native Android apps</strong> with Kotlin &amp; Jetpack Compose, <strong>Linux tooling</strong>, and <strong>applied ML &amp; search systems</strong> — favoring lightweight architectures that run cleanly without unnecessary bloat.
+  Software developer building <strong>cloud-first web applications</strong>, <strong>native Android apps</strong> with Kotlin &amp; Jetpack Compose, <strong>Linux tooling</strong>, and <strong>applied machine learning</strong> — favoring lightweight architectures that run cleanly without unnecessary bloat.
 </p>
 
 ## Featured Work
@@ -32,20 +32,20 @@
       <p><code>Kotlin</code> <code>C / C++</code> <code>CMake</code> <code>Android NDK</code> <code>Media3</code></p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/yeartwothousandfive/scholarlocal">ScholarLocal</a></h3>
-      <p>Institutional research repository powered by full-document PDF &amp; OCR extraction, TF-IDF cosine similarity ranking, RBAC governance, and activity telemetry.</p>
-      <p><code>PHP</code> <code>Python</code> <code>OpenCV</code> <code>MySQL / TiDB</code> <code>Docker</code></p>
+      <h3><a href="https://github.com/yeartwothousandfive/multilogin-manjaro">Multilogin for Manjaro</a></h3>
+      <p>Unofficial Arch / Manjaro Linux community package and PKGBUILD workflow for running Multilogin Desktop natively via <code>pacman</code>.</p>
+      <p><code>Shell</code> <code>PKGBUILD</code> <code>Manjaro Linux</code> <code>Arch Packaging</code></p>
     </td>
   </tr>
 </table>
 
 <p align="center">
-  <sub>Also maintaining <a href="https://github.com/yeartwothousandfive/multilogin-manjaro">multilogin-manjaro</a> (Arch/Manjaro PKGBUILD packaging) and <a href="https://github.com/yeartwothousandfive/ai-learning-journey">ai-learning-journey</a> (Python &amp; scikit-learn experiments).</sub>
+  <sub>Also exploring Python &amp; scikit-learn in <a href="https://github.com/yeartwothousandfive/ai-learning-journey">ai-learning-journey</a>.</sub>
 </p>
 
 ## Stack & Services
 
-<img src="./stack.svg" width="100%" alt="Languages: PHP, Kotlin, Python, JavaScript, C, C++, Java, Shell; Mobile and Web: Jetpack Compose, HTML5, CSS3, Apache, Gradle, CMake; Cloud and Services: Cloudflare R2, Render, GitHub Actions, GitHub Pages, Vercel, Oracle, Telegram; Data and ML: TiDB, MySQL, MariaDB, SQLite, MongoDB, scikit-learn, OpenCV; Tools and IDEs: Docker, Git, VS Code, Android Studio, Antigravity, DBeaver; Systems: Manjaro, Ubuntu, Termux, Android" />
+<img src="./stack.svg" width="100%" alt="Languages: PHP, Kotlin, Python, JavaScript, C, C++, Java, Shell; Mobile and Web: Jetpack Compose, HTML5, CSS3, Apache, Gradle, CMake; Cloud and Services: Cloudflare R2, Render, GitHub Actions, GitHub Pages, Vercel, Oracle, Telegram; Data and ML: TiDB, MySQL, MariaDB, SQLite, MongoDB, scikit-learn; Tools and IDEs: Docker, Git, VS Code, Android Studio, Antigravity, DBeaver; Systems: Manjaro, Ubuntu, Termux, Android" />
 
 ## Activity
 
