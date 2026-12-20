@@ -45,7 +45,7 @@
 
 ## Stack & Services
 
-<img src="./stack.svg" width="100%" alt="Languages: PHP, Kotlin, Python, JavaScript, C, C++, Java, Shell; Mobile and Web: Jetpack Compose, HTML5, CSS3, Apache, Gradle, CMake; Cloud and Services: Cloudflare R2, Render, GitHub Actions, GitHub Pages, Vercel, Oracle, Telegram; Data and ML: TiDB, MySQL, MariaDB, SQLite, MongoDB, scikit-learn; Tools and IDEs: Docker, Git, VS Code, Android Studio, Antigravity, DBeaver; Systems: Manjaro, Ubuntu, Termux, Android" />
+<img src="./stack.svg" width="100%" alt="Languages: PHP, Kotlin, Python, JavaScript, C, C++, Java, Shell; Mobile and Web: Jetpack Compose, HTML5, CSS3, Apache, Gradle, CMake; Cloud and Services: Cloudflare R2, Render, GitHub Actions, GitHub Pages, Vercel, Oracle, Telegram; Data and ML: TiDB, MySQL, MariaDB, SQLite, MongoDB, scikit-learn; Tools and IDEs: Docker, Git, VS Code, Android Studio, DBeaver; Systems: Manjaro, Ubuntu, Termux, Android" />
 
 ## Activity
 
